@@ -217,6 +217,7 @@ This section covers data quality for time series data.
 
 - [Darts](https://github.com/unit8co/darts) - A Python library for time series forecasting and anomaly detection. (2020)
 - [tslearn](https://github.com/tslearn-team/tslearn) - A machine learning toolkit dedicated to time series data. (2017)
+- [tagtwins](https://github.com/yunusemrejr/tagtwins) - A command-line tool that finds sensor tags in a historian export that silently read the same sensor: exact, rescaled and delayed copies. (2026)
 
 ## Graph Data
 
