@@ -202,6 +202,7 @@ This section covers data quality for tabular data.
 - [Local Row Check](https://github.com/jhrch7/local-row-check) - A Python CLI with no external dependencies for reconciling CSVs, reviewing blank or duplicate keys, and reporting selected value changes, row counts, and file hashes. (2026).
 - [Every Number Sample Exports](https://github.com/309dot/every-number-sample-exports) - Six sets of fictional weekly CSV and XLSX exports with known rows to leave out (test accounts, spam, duplicates, totals rows) for testing parsers and data quality checks; CC0. (2026)
 - [EnviroQC](https://github.com/LiuxinBlade/EnviroQC) - Data-quality screening for environmental monitoring CSV/XLSX tables with YAML rules and row-level traceability. (2026)
+- [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for primary-key visual table diffing, column profiling, and streaming inspection of Parquet, SQLite (>250 MB), Excel (.xlsx), CSV, and JSONL files. (2026)
 
 ## Time Series Data
 
