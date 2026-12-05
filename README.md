@@ -199,6 +199,7 @@ This section covers data quality for tabular data.
 - [DataCheck](https://datacheck.cc) - Checks research data tables (CSV, TSV, XLSX) for reused values, shifted sequences and fixed-multiple patterns, tracing each finding to its source cells. (2026)
 - [Pandas Profiling](https://github.com/pandas-profiling/pandas-profiling) - A tool for generating profile reports from pandas DataFrames. (2016)
 - [DataProfiler](https://github.com/capitalone/DataProfiler) - A Python library for data profiling and data quality validation. (2021)
+- [CSV Row Realigner Browser Edition](https://github.com/zhailong8845-art/csv-row-realigner-web) - A local browser tool that repairs over-wide CSV rows and emits a fail-closed record-count audit. (2026)
 - [Spreadsheet Data Quality Audit - Fictional Sample](https://github.com/ja9740913/spreadsheet-data-quality-audit-sample) - A fixed fictional XLSX input with redacted Excel, Markdown, and JSON audit outputs; sample only, not an audit engine. (2026)
 - [compara](https://github.com/andrey-usa/compara) - A Rust CLI for exhaustive comparison of two tabular files (CSV, TSV, NDJSON, Parquet) on a composite key, reporting row-level and column-level differences. (2026)
 - [Local Row Check](https://github.com/jhrch7/local-row-check) - A Python CLI with no external dependencies for reconciling CSVs, reviewing blank or duplicate keys, and reporting selected value changes, row counts, and file hashes. (2026).
