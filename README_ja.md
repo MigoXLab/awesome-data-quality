@@ -176,6 +176,7 @@
 - [DataProfiler](https://github.com/capitalone/DataProfiler) - データプロファイリングとデータ品質検証のためのPythonライブラリ。(2021)
 - [CSV Row Realigner ブラウザ版](https://github.com/zhailong8845-art/csv-row-realigner-web) - ローカルブラウザで列数超過のCSV行を修復し、失敗時に停止するレコード数監査を生成するツール。(2026)
 - [Spreadsheet Data Quality Audit - Fictional Sample](https://github.com/ja9740913/spreadsheet-data-quality-audit-sample) - 固定された架空の XLSX 入力と、機密値を除いた Excel、Markdown、JSON 形式の監査出力。サンプルのみで、監査エンジンは含みません。(2026)
+- [ChartReceipt mismatch walkthrough](https://github.com/israeldi/flamingo-api-examples/blob/main/chartreceipt/README.md) - 架空の PowerPoint ファイルと記録済みの JSON レポートで、グラフキャッシュと埋め込みワークブックの値の不一致を示す無料サンプル。検査ツールは別売りで、買い切り9米ドル。
 
 ## 時系列データ
 
