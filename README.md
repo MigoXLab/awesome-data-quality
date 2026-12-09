@@ -76,6 +76,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [pii-scan](https://github.com/basovdanil/pii-scan) - A standard-library CLI that scans CSV exports for e-mail addresses, phone numbers, passport pairs and SNILS, reports masked examples only, and returns exit code 4 so a pipeline stops before personal data leaves the company. (2026)
 - [Nullwake](https://github.com/akhilp-prog/nullwake) - A self-hosted service that checks warehouse tables (Postgres, Snowflake, BigQuery) for freshness, volume, schema and custom SQL rules, and alerts the team that owns each table. (2026)
 - [EazyDataFix](https://github.com/suneelprojects/eazydatafix) - A Python library for data quality scoring, validation contracts, and cleaning pipelines for pandas, CSV, and Excel, with Power BI-ready output. (2026)
+- [falseok](https://github.com/benchmarked-hq/falseok) - A dependency-free Python and JavaScript library and CLI that flags scraped pages that came back 200 OK but are really block pages, login walls or empty shells, and compares a dataset with the previous run to catch silent breakage. (2026)
 
 ### Data Readiness Assessment
 
