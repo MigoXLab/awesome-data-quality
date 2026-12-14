@@ -77,6 +77,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [Nullwake](https://github.com/akhilp-prog/nullwake) - A self-hosted service that checks warehouse tables (Postgres, Snowflake, BigQuery) for freshness, volume, schema and custom SQL rules, and alerts the team that owns each table. (2026)
 - [EazyDataFix](https://github.com/suneelprojects/eazydatafix) - A Python library for data quality scoring, validation contracts, and cleaning pipelines for pandas, CSV, and Excel, with Power BI-ready output. (2026)
 - [falseok](https://github.com/benchmarked-hq/falseok) - A dependency-free Python and JavaScript library and CLI that flags scraped pages that came back 200 OK but are really block pages, login walls or empty shells, and compares a dataset with the previous run to catch silent breakage. (2026)
+- [dedupe-csv](https://github.com/ljm2002cn/automation-packs/tree/main/free-tools/dedupe-csv) - A standard-library Python CLI that trims whitespace, drops blank rows and removes duplicate rows by a chosen key column in one CSV file, keeping the first (or last) occurrence. (2026)
 
 ### Data Readiness Assessment
 
