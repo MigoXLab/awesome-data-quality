@@ -80,6 +80,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [falseok](https://github.com/benchmarked-hq/falseok) - A dependency-free Python and JavaScript library and CLI that flags scraped pages that came back 200 OK but are really block pages, login walls or empty shells, and compares a dataset with the previous run to catch silent breakage. (2026)
 - [dedupe-csv](https://github.com/ljm2002cn/automation-packs/tree/main/free-tools/dedupe-csv) - A standard-library Python CLI that trims whitespace, drops blank rows and removes duplicate rows by a chosen key column in one CSV file, keeping the first (or last) occurrence. (2026)
 - [SheetReview](https://github.com/uniqueopensource/unique-sheetreview) - Checks CSV and Excel files for data-quality issues and exports an annotated Excel review workbook.
+- [DataSimula](https://datasimula.com/) - A free browser-local synthetic data and relational fixture generator (no upload) with seeded SQLite, DuckDB, Parquet, JSON Schema boundary/negative cases, and CC0 reconciliation benchmarks. (2026)
 
 ### Data Readiness Assessment
 
