@@ -81,6 +81,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [dedupe-csv](https://github.com/ljm2002cn/automation-packs/tree/main/free-tools/dedupe-csv) - A standard-library Python CLI that trims whitespace, drops blank rows and removes duplicate rows by a chosen key column in one CSV file, keeping the first (or last) occurrence. (2026)
 - [SheetReview](https://github.com/uniqueopensource/unique-sheetreview) - Checks CSV and Excel files for data-quality issues and exports an annotated Excel review workbook.
 - [pygarble](https://github.com/brightertiger/pygarble) - A Python library that flags gibberish text (keyboard mashing, random strings, mojibake) locally with no dependencies in the base install, for data cleaning and input validation. (2025)
+- [QuorumProof Data & Rounding Verifiers](https://quorumproof.com/tools/spreadsheet-compare/) - Free browser-local CSV/spreadsheet diffing and C# vs SQL Server banker's rounding tie-out tools with zero server upload, paired with the MIT offline SHA-256/MANIFEST.sha256 and batch rounding CLI [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify).
 
 ### Data Readiness Assessment
 
