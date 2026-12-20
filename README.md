@@ -249,6 +249,7 @@ This section covers data quality for graph data.
 
 - [DGL](https://github.com/dmlc/dgl) - A Python package for deep learning on graphs. (2018)
 - [NetworkX](https://github.com/networkx/networkx) - A Python package for the creation, manipulation, and study of complex networks. (2008)
+- [Relational Identity Structure (RIS)](https://github.com/antofallea/relational-identity-structure) - Graph-based entity resolution and deduplication prototype using deterministic weighted relational hash signatures with reproducible benchmarks. (2026)
 
 ## Data-Centric AI
 
