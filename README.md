@@ -218,6 +218,7 @@ This section covers data quality for tabular data.
 - [Every Number Sample Exports](https://github.com/309dot/every-number-sample-exports) - Six sets of fictional weekly CSV and XLSX exports with known rows to leave out (test accounts, spam, duplicates, totals rows) for testing parsers and data quality checks; CC0. (2026)
 - [EnviroQC](https://github.com/LiuxinBlade/EnviroQC) - Data-quality screening for environmental monitoring CSV/XLSX tables with YAML rules and row-level traceability. (2026)
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for primary-key visual table diffing, column profiling, and streaming inspection of Parquet, SQLite (>250 MB), Excel (.xlsx), CSV, and JSONL files. (2026)
+- [Order Check](https://lz020316.github.io/order-check/#sample) - Compares ordered and shipped quantities by order and SKU across split shipments and traces mismatches to source rows. (2026)
 
 ## Time Series Data
 
