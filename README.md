@@ -85,6 +85,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [QuorumProof Data & Rounding Verifiers](https://quorumproof.com/tools/spreadsheet-compare/) - Free browser-local CSV/spreadsheet diffing and C# vs SQL Server banker's rounding tie-out tools with zero server upload, paired with the MIT offline SHA-256/MANIFEST.sha256 and batch rounding CLI [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify).
 - [upc-tools](https://github.com/proofsku/upc-tools) - A dependency-free Python and JavaScript library that checks UPC, EAN and GTIN check digits, restores leading zeros dropped by Excel, flags codes already lost to scientific notation, and converts GTIN-14, EAN-13 and UPC-E to UPC-A where possible. (2026)
 - [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents. (2023)
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-local data toolbox (no signup, no upload) that cleans, validates, deduplicates, merges, splits and converts CSV, Excel, JSONL, Parquet and SQLite files. (2026)
 
 ### Data Readiness Assessment
 
