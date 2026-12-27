@@ -196,6 +196,7 @@ This section covers data quality for multimodal data, including image-text pairs
 - [img2dataset](https://github.com/rom1504/img2dataset) - A tool for efficiently downloading and processing image-text datasets. (2021)
 - [Kalanos](https://github.com/KalanosAI/kalanos) - Open-source CLI for auditing LeRobot, HDF5, and ROS 2 MCAP recordings before training, with per-episode HTML and JSON reports and optional frozen-frame checks.
 - [leCop](https://github.com/michele-xilo/leCop) - A fast Rust CLI that checks LeRobot robot-learning datasets (state, action and video) for broken episodes, timestamp drift, wrong stats and video/metadata mismatches, without decoding video. (2026)
+- [What moved?](https://github.com/abdumutalipabay0/what-moved) - An open-source browser page and CLI that finds after which episode a standing camera moved in a LeRobot robot-learning recording, and lists which episodes share one viewpoint. (2026)
 
 ## Tabular Data
 
