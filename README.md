@@ -55,6 +55,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [Free CSV Cleaner](https://tools.gougousongsong.dpdns.org/csv-cleaner/) - Browser-local CSV cleaner (no upload) that trims, deduplicates, normalises dates and money, and flags ambiguous cells such as decimal commas and impossible dates for human review instead of guessing. (2026)
 - [Catalog Capture CSV Review](https://kit.chcbz.net/tools/catalog-capture-product-link-review/) - Browser-local checker for product names, displayed prices, and direct links, with optional comparison against a second capture by exact URL. (2026)
 - [CSV Rescue Kit](https://csv-rescue-kit-20261002.samgelosh.chatgpt.site) - Offline browser HTML CSV cleaner with trimming and exact-row deduplication; free 100-row demo and a $19 one-time paid proprietary full kit. (2026)
+- [CSV Quality Audit Mini-Trial](https://szqlin.itch.io/csv-quality-audit-free-demo) - Offline browser CSV/TSV mini-trial for up to 50 data rows, with header, column-count, and selected-column blank-cell checks; optional $9 paid full edition. (2026)
 - [Pandas Profiling](https://github.com/pandas-profiling/pandas-profiling) - Generates profile reports from pandas DataFrames. (2016)
 - [csv-peek](https://github.com/CindyLiao1106/csv-peek) - A zero-dependency command line profiler for CSV/TSV files: column types, null rates, unique counts and duplicate rows. (2026)
 - [DataProfiler](https://github.com/capitalone/DataProfiler) - A Python library for automated data profiling. (2021)
