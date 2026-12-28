@@ -225,6 +225,7 @@ This section covers data quality for tabular data.
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for primary-key visual table diffing, column profiling, and streaming inspection of Parquet, SQLite (>250 MB), Excel (.xlsx), CSV, and JSONL files. (2026)
 - [Order Check](https://lz020316.github.io/order-check/#sample) - Compares ordered and shipped quantities by order and SKU across split shipments and traces mismatches to source rows. (2026)
 - [RowVista](https://github.com/kkm6744/rowvista) - Checks successive CSV and TSV exports for missing keys, changed values and schema drift against configurable thresholds. (2026)
+- [Data Reconciliation Checker](https://metricoak.com/tools/data-reconciliation-checker) - A free browser tool that compares two CSV or JSON exports by key and separates missing rows, changed values and formatting-only differences, with no upload. (2026)
 
 ## Time Series Data
 
