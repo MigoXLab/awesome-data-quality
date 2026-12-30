@@ -141,6 +141,7 @@ This section covers data quality for large language model fine-tuning data.
 - [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) - A project to create high-quality instruction-following data. (2022)
 - [Argilla](https://github.com/argilla-io/argilla) - An open-source data curation platform for LLMs. (2021)
 - [Adaption](https://docs.adaptionlabs.ai/adaptive-data/overview/) - A commercial platform that adapts and optimizes source data into model-ready fine-tuning datasets and compares quality signals for the source and adapted data. (2026)
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - A free browser calculator for percent agreement, Cohen's kappa, Fleiss' kappa and Krippendorff's alpha, with CSV or TSV file loading, result download and a shareable link.
 
 ### LLM Data Management
 
