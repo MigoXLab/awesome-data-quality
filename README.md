@@ -213,6 +213,7 @@ This section covers data quality for tabular data.
 
 - [feature-contracts](https://github.com/RishabhPande/feature-contracts) - Experimental Python feature-relation checks and paging with a runnable synthetic corruption example; the historical reproduction package is incomplete. (2026)
 - [DataCheck](https://datacheck.cc) - Checks research data tables (CSV, TSV, XLSX) for reused values, shifted sequences and fixed-multiple patterns, tracing each finding to its source cells. (2026)
+- [web-fact-verifier-qwen3-4b](https://huggingface.co/PrivateSchool/web-fact-verifier-qwen3-4b) - Open 4B QLoRA verifier that audits extracted structured facts against raw webpage quotes (verifying, correcting, or rejecting unsupported extractions; 0.894 bad-fact F1 and 93.4% bad-fact recall on unseen domains). Apache 2.0. (2026)
 - [us-tariff-invoice-auditor](https://github.com/ww1049282751/us-tariff-invoice-auditor) - Zero-dependency MIT tabular reconciliation CLI and browser-local auditor for detecting duplicate AWBs, unverified fallback HTS codes, origin mismatches, and bundle double-taxing in carrier duty CSVs.
 - [Pandas Profiling](https://github.com/pandas-profiling/pandas-profiling) - A tool for generating profile reports from pandas DataFrames. (2016)
 - [DataProfiler](https://github.com/capitalone/DataProfiler) - A Python library for data profiling and data quality validation. (2021)
