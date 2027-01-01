@@ -89,6 +89,7 @@ This section covers data quality for traditional structured and unstructured dat
 - [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents. (2023)
 - [Zetrenoid](https://zetrenoid.com/) - Free browser-local data toolbox (no signup, no upload) that cleans, validates, deduplicates, merges, splits and converts CSV, Excel, JSONL, Parquet and SQLite files. (2026)
 - [WolfKatharsis](https://github.com/cristopv-dev/WolfKatharsis) - A local-first Python toolkit for cleaning and validating CSV/XLSX data, with multilingual schema inference and reproducible quality audits.
+- [Free Offline CSV Duplicate Checker](https://zzjj9911-source.github.io/csv-duplicate-merge-demo/) - Browser-local checker (no upload, no signup) that normalizes capitalization/spaces and reports duplicate SKU/email/order-ID groups with row numbers; page links a paid $19 offline merging kit. (2027)
 
 ### Data Readiness Assessment
 
