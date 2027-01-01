@@ -232,6 +232,7 @@ This section covers data quality for tabular data.
 - [Data Reconciliation Checker](https://metricoak.com/tools/data-reconciliation-checker) - A free browser tool that compares two CSV or JSON exports by key and separates missing rows, changed values and formatting-only differences, with no upload. (2026)
 - [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Zero-dependency Node.js CLI preflight validator for Shopify and WooCommerce supplier CSVs with reproducible bad-CSV fixtures, catching Excel 1.23E+11 barcode truncation, stripped GS1 leading zeros, EU comma decimals, UTF-8 BOM/mojibake, and variant handle conflicts. (2026)
 - [FeedLatch](https://github.com/kinglongxxx/feedlatch) - Matches physical stock counts by SKU and location, distinguishes uncounted items from zeros and compares supplier CSV snapshots for stock and price changes. (2026)
+- [BinaryTap Reconcile Two Datasets](https://binarytap.com/tools/reconcile-data?utm_source=awesome-data-quality&utm_medium=directory&utm_campaign=directories_2027q1) - A free browser tool that reconciles two CSV or Excel datasets by key, with optional numeric tolerance and total checks, and processes files without uploading them. (2026)
 
 ## Time Series Data
 
