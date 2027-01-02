@@ -234,7 +234,9 @@ This section covers data quality for tabular data.
 - [FeedLatch](https://github.com/kinglongxxx/feedlatch) - Matches physical stock counts by SKU and location, distinguishes uncounted items from zeros and compares supplier CSV snapshots for stock and price changes. (2026)
 - [BinaryTap Reconcile Two Datasets](https://binarytap.com/tools/reconcile-data?utm_source=awesome-data-quality&utm_medium=directory&utm_campaign=directories_2027q1) - A free browser tool that reconciles two CSV or Excel datasets by key, with optional numeric tolerance and total checks, and processes files without uploading them. (2026)
 
-## Time Series Data
+- [Rowfox](https://github.com/danielfullsite/rowfox) - Local Python CLI to compare tabular exports by row ID and flag missing or changed rows even when totals match.
+
+ ## Time Series Data
 
 This section covers data quality for time series data.
 
