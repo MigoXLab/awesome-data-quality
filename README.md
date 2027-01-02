@@ -233,7 +233,9 @@ This section covers data quality for tabular data.
 - [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Zero-dependency Node.js CLI preflight validator for Shopify and WooCommerce supplier CSVs with reproducible bad-CSV fixtures, catching Excel 1.23E+11 barcode truncation, stripped GS1 leading zeros, EU comma decimals, UTF-8 BOM/mojibake, and variant handle conflicts. (2026)
 - [FeedLatch](https://github.com/kinglongxxx/feedlatch) - Matches physical stock counts by SKU and location, distinguishes uncounted items from zeros and compares supplier CSV snapshots for stock and price changes. (2026)
 
-## Time Series Data
+- [Rowfox](https://github.com/danielfullsite/rowfox) - Local Python CLI to compare tabular exports by row ID and flag missing or changed rows even when totals match.
+
+ ## Time Series Data
 
 This section covers data quality for time series data.
 
